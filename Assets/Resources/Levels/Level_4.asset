@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4002ba4be563ef4fbfa5138512476e5, type: 3}
+  m_Name: Level_4
+  m_EditorClassIdentifier: Assembly-CSharp::DataStructureDungeon.DataStructures.LevelData
+  levelID: 4
+  nextLevelID: 5
+  concept: 1
+  puzzleType: 7
+  conceptSummary: Queues are used for processing tasks in order. Elements are added
+    at the REAR (Tail) and removed from the FRONT (Head).
+  instructionText: 'The dungeon''s ''Task Queue'' is overloaded. Dequeue the blocks
+    until ''Task_C'' reaches the portal. Remember: others can still join the line
+    at the rear!'
+  initialData:
+  - Task_A
+  - Task_B
+  - Task_C
+  failureHint: You can only remove from the FRONT of the queue. Task_C has to wait
+    for A and B to leave.
+  targetCount: 2
+  correctAnswerKeyword: FRONT
+  conceptRecap: System clear! Task_C is now being processed. Queues keep everything
+    in a strict, fair sequence.
+  quiz:
+    question: In a Queue, where does a new element (Enqueue) get added?
+    options:
+    - At the Top
+    - In the Middle
+    - At the Rear (Tail)
+    correctIndex: 2
+    explanation: Newcomers join the end of the line (the Rear), while processing
+      happens at the Front.
+  reward: 150

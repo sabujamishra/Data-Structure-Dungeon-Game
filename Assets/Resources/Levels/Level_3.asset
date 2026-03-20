@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4002ba4be563ef4fbfa5138512476e5, type: 3}
+  m_Name: Level_3
+  m_EditorClassIdentifier: Assembly-CSharp::DataStructureDungeon.DataStructures.LevelData
+  levelID: 3
+  nextLevelID: 4
+  concept: 1
+  puzzleType: 7
+  conceptSummary: 'A Queue follows the FIFO (First In, First Out) principle. It''s
+    like a line at a supermarket: the first person to arrive is the first to be served.'
+  instructionText: A line of blocks is blocking the portal. In a Queue, the first
+    block in line must leave first. Dequeue all blocks in the order they arrived!
+  initialData:
+  - First
+  - Second
+  - Third
+  failureHint: Who arrived first? In a Queue, the block at the FRONT is always the
+    next to leave.
+  targetCount: 3
+  correctAnswerKeyword: FRONT
+  conceptRecap: Great! In a Queue, the first one in (First) is the first one out.
+    This is Fair-Play logic!
+  quiz:
+    question: What does FIFO stand for?
+    options:
+    - First In First Out
+    - Fast In Fast Out
+    - Fixed Item Front Order
+    correctIndex: 1
+    explanation: First In First Out ensures the oldest item in the collection is
+      processed first.
+  reward: 100

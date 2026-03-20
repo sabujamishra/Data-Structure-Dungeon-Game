@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4002ba4be563ef4fbfa5138512476e5, type: 3}
+  m_Name: Level_9
+  m_EditorClassIdentifier: Assembly-CSharp::DataStructureDungeon.DataStructures.LevelData
+  levelID: 9
+  nextLevelID: 10
+  concept: 4
+  puzzleType: 1
+  conceptSummary: Graphs are networks of 'Nodes' connected by 'Edges'. Unlike Trees,
+    Graphs can have cycles (loops) and multiple paths between the same nodes.
+  instructionText: The dungeon's lighting grid is a Graph. Connect Node_A to Node_C
+    via the shortest Edge path!
+  initialData:
+  - Node_A
+  - Node_B
+  - Node_C
+  failureHint: Nodes are the circles, Edges are the lines connecting them. Follow
+    the connections!
+  targetCount: 2
+  correctAnswerKeyword: EDGE
+  conceptRecap: Path established! Graphs are used for GPS navigation and Social Media
+    friend networks.
+  quiz:
+    question: What is a 'Cycle' in a graph?
+    options:
+    - A path that starts and ends at the same node
+    - A node with no edges
+    - A very large node
+    correctIndex: 0
+    explanation: A cycle is a closed loop where you can return to your starting point
+      by following edges.
+  reward: 350

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4002ba4be563ef4fbfa5138512476e5, type: 3}
+  m_Name: Level_5
+  m_EditorClassIdentifier: Assembly-CSharp::DataStructureDungeon.DataStructures.LevelData
+  levelID: 5
+  nextLevelID: 6
+  concept: 2
+  puzzleType: 1
+  conceptSummary: An Array is a collection of elements identified by an 'Index' (starting
+    from 0). Unlike Stacks/Queues, you can access ANY element directly if you know
+    its index.
+  instructionText: 'The array ''GemRack'' has 5 slots. Find the gem at Index 3! Remember:
+    computer scientists start counting at ZERO (0, 1, 2, ...).'
+  initialData:
+  - Slot_0
+  - Slot_1
+  - Slot_2
+  - Gem_Target
+  - Slot_4
+  failureHint: Check Slot 0 first. If you want Index 3, that is the FOURTH item in
+    the line.
+  targetCount: 1
+  correctAnswerKeyword: INDEX_3
+  conceptRecap: Success! Indexing allows high-speed access. By jumping straight to
+    Index 3, you bypassed the rest.
+  quiz:
+    question: In an array of size 10, what is the index of the last element?
+    options:
+    - 10
+    - 9
+    - 0
+    correctIndex: 1
+    explanation: Since we start at 0, an array of size N has indices from 0 to N-1.
+  reward: 200

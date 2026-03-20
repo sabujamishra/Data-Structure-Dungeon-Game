@@ -1,0 +1,72 @@
+# Technical Report Diagrams
+
+## 1. System Architecture Diagram
+Describes how the different components of the Data Structure Dungeon interact.
+
+```mermaid
+graph TD
+    GameManager[GameManager] --> LevelManager[LevelManager]
+    GameManager --> UIManager[UIManager]
+    GameManager --> SaveSystem[SaveSystem]
+    
+    LevelManager --> LevelData[LevelData ScriptableObject]
+    
+    LevelData --> QuizQuestion[QuizQuestion Data Model]
+    
+    UIManager --> HUD[HUD Controller]
+    UIManager --> QuizUI[Quiz UI Handler]
+    UIManager --> SandboxUI[Sandbox/Learn UI]
+    
+    SandboxUI --> SandboxLogic[DataStructuresLogic Shared Engine]
+    PuzzleSystem --> SandboxLogic
+```
+
+## 2. Game Flow Diagram
+Illustrates the typical user journey from learning to assessment.
+
+```mermaid
+graph LR
+    Start[Level Start] --> Intro[Concept Explanation]
+    Intro --> Game[Interactive Puzzle]
+    Game --> Sandbox[Optional: Sandbox Exploration]
+    Sandbox --> Quiz[Concept Quiz Validation]
+    Quiz --> Result[Level Complete / Reward]
+    Result --> Next[Next Level]
+```
+
+## 3. Data Model Diagram
+Shows the structure of the data-driven level system.
+
+```mermaid
+classDiagram
+    class LevelData {
+        +string levelID
+        +DataStructureConcept concept
+        +PuzzleType puzzleType
+        +string instructionText
+        +QuizQuestion quiz
+        +int reward
+    }
+    class QuizQuestion {
+        +string question
+        +string[] options
+        +int correctIndex
+        +string explanation
+    }
+    LevelData *-- QuizQuestion
+```
+
+## 4. Educational Justification (Pedagogical Strategy)
+This project is not just a game; it is a designed learning system built on clinical pedagogical strategies for MCA-level evaluation.
+
+### Engagement & Retention
+By transforming abstract concepts like "LIFO" and "FIFO" into interactive 3D puzzles, we move from **Passive Learning** (reading) to **Active Learning** (doing). This significantly improves concept retention.
+
+### Interactive Visualization
+The real-time synchronization between logical collections (native C# Stack/Queue) and physical objects provides an immediate mental model of data structure behavior, which is often a major hurdle in computer science education.
+
+### Risk-Free Experimentation (Sandbox)
+The Sandbox Mode allows students to perform operations without the pressure of a "game over." By logging every operation (e.g., [Push(A)](file:///c:/Users/mrsbz/OneDrive/Documents/unity_projects/Data%20Structure%20Dungeon%20game/Assets/Scripts/DataStructures/DataStructuresLogic.cs#10-16), [Pop()](file:///c:/Users/mrsbz/OneDrive/Documents/unity_projects/Data%20Structure%20Dungeon%20game/Assets/Scripts/DataStructures/DataStructuresLogic.cs#17-28)), the system makes the underlying "cause and effect" of data structures visible.
+
+### Assessment & Feedback Loop
+The data-driven quiz and the failure feedback system (Failure Hints) ensure that mistakes are treated as learning opportunities, providing targeted hints that reinforce the specific concept being tested.
