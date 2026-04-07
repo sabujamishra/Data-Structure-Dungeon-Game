@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d4002ba4be563ef4fbfa5138512476e5, type: 3}
-  m_Name: Level_3
+  m_Name: 3
   m_EditorClassIdentifier: Assembly-CSharp::DataStructureDungeon.DataStructures.LevelData
   levelID: 3
   nextLevelID: 4

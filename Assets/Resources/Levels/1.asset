@@ -10,10 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d4002ba4be563ef4fbfa5138512476e5, type: 3}
-  m_Name: Level_1
+  m_Name: 1
   m_EditorClassIdentifier: Assembly-CSharp::DataStructureDungeon.DataStructures.LevelData
-  levelID: 1
-  nextLevelID: 2
+  levelID: Level_1
+  nextLevelID: Level_2
+  sceneName: Level_1
   concept: 0
   puzzleType: 4
   conceptSummary: "A Stack is a linear data structure that follows the LIFO (Last
